@@ -4,6 +4,8 @@ Built during the **HCLTech internship programme** at Aarupadai Veedu Institute o
 
 Bazar.in is an online shopping platform with a product catalog, cart, order flow, an AI "Style Adviser" page and Razorpay payments.
 
+### 🔗 [Live demo](https://ibukkaaa.github.io/HCL_project_avit/)
+
 ## My role
 
 - **Frontend:** designed and built the user interface in HTML, CSS and JavaScript (`bazar.in.html`, `styleadviser.html`)
